@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "name": "Office Renovation Project",
+        "customer": "Acme Corporation",
+        "budget": 50000.00,
+        "spent": 32000.00,
+        "startDate": "2023-01-01",
+        "endDate": "2023-06-30",
+        "description": "Complete office renovation including furniture and equipment",
+        "status": "Active",
+        "tasks": [
+            {"name": "Design phase", "completed": true},
+            {"name": "Procurement of furniture", "completed": true},
+            {"name": "Installation of new equipment", "completed": false},
+            {"name": "Staff training", "completed": false},
+            {"name": "Final walkthrough", "completed": false}
+        ]
+    },
+    {
+        "id": 2,
+        "name": "IT Infrastructure Upgrade",
+        "customer": "Tech Solutions Inc",
+        "budget": 75000.00,
+        "spent": 45000.00,
+        "startDate": "2023-02-01",
+        "endDate": "2023-08-31",
+        "description": "Upgrade entire IT infrastructure including servers and networking",
+        "status": "Active",
+        "tasks": [
+            {"name": "Network assessment", "completed": true},
+            {"name": "Server procurement", "completed": true},
+            {"name": "Network cabling", "completed": true},
+            {"name": "Server installation", "completed": false},
+            {"name": "System testing", "completed": false}
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Warehouse Optimization",
+        "customer": "Global Enterprises",
+        "budget": 30000.00,
+        "spent": 30000.00,
+        "startDate": "2023-01-15",
+        "endDate": "2023-04-15",
+        "description": "Optimize warehouse layout and implement new inventory system",
+        "status": "Completed",
+        "tasks": [
+            {"name": "Layout design", "completed": true},
+            {"name": "Equipment procurement", "completed": true},
+            {"name": "Installation", "completed": true},
+            {"name": "Staff training", "completed": true},
+            {"name": "Go-live support", "completed": true}
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Marketing Campaign Launch",
+        "customer": "Retail Chain Ltd",
+        "budget": 25000.00,
+        "spent": 18000.00,
+        "startDate": "2023-03-01",
+        "endDate": "2023-05-31",
+        "description": "Launch comprehensive marketing campaign across all channels",
+        "status": "Active",
+        "tasks": [
+            {"name": "Campaign strategy", "completed": true},
+            {"name": "Content creation", "completed": true},
+            {"name": "Social media setup", "completed": false},
+            {"name": "Email marketing", "completed": false},
+            {"name": "Performance tracking", "completed": false}
+        ]
+    },
+    {
+        "id": 5,
+        "name": "ERP System Implementation",
+        "customer": "Manufacturing Co",
+        "budget": 100000.00,
+        "spent": 25000.00,
+        "startDate": "2023-04-01",
+        "endDate": "2023-12-31",
+        "description": "Implement new ERP system across all business units",
+        "status": "Active",
+        "tasks": [
+            {"name": "Requirements gathering", "completed": true},
+            {"name": "System selection", "completed": false},
+            {"name": "Data migration planning", "completed": false},
+            {"name": "User training", "completed": false},
+            {"name": "Go-live preparation", "completed": false}
+        ]
+    }
+]

@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "name": "Acme Corporation",
+        "contact": "john.doe@acme.com",
+        "address": "123 Main St, Anytown, USA",
+        "balance": 2500.00,
+        "creditLimit": 10000.00,
+        "status": "Active"
+    },
+    {
+        "id": 2,
+        "name": "Tech Solutions Inc",
+        "contact": "jane.smith@techsolutions.com",
+        "address": "456 Tech Ave, Silicon Valley, CA",
+        "balance": 1500.00,
+        "creditLimit": 15000.00,
+        "status": "Active"
+    },
+    {
+        "id": 3,
+        "name": "Global Enterprises",
+        "contact": "bob.wilson@globalent.com",
+        "address": "789 Business Blvd, New York, NY",
+        "balance": 3200.00,
+        "creditLimit": 20000.00,
+        "status": "Active"
+    },
+    {
+        "id": 4,
+        "name": "Retail Chain Ltd",
+        "contact": "alice.brown@retailchain.com",
+        "address": "321 Commerce St, Chicago, IL",
+        "balance": 850.00,
+        "creditLimit": 8000.00,
+        "status": "Active"
+    },
+    {
+        "id": 5,
+        "name": "Manufacturing Co",
+        "contact": "charlie.davis@manufacturing.com",
+        "address": "654 Industrial Rd, Detroit, MI",
+        "balance": 0.00,
+        "creditLimit": 25000.00,
+        "status": "Active"
+    }
+]

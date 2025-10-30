@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "name": "Supply Chain Partners",
+        "contact": "orders@supplychain.com",
+        "address": "100 Supplier Way, Logistics City, TX",
+        "balance": 1200.00,
+        "paymentTerms": "Net 30",
+        "status": "Active"
+    },
+    {
+        "id": 2,
+        "name": "Industrial Supplies Co",
+        "contact": "sales@industrialsupplies.com",
+        "address": "200 Manufacturing Rd, Factory Town, OH",
+        "balance": 850.00,
+        "paymentTerms": "Net 60",
+        "status": "Active"
+    },
+    {
+        "id": 3,
+        "name": "Tech Components Ltd",
+        "contact": "procurement@techcomponents.com",
+        "address": "300 Silicon Dr, Electronics Valley, CA",
+        "balance": 2100.00,
+        "paymentTerms": "Net 30",
+        "status": "Active"
+    },
+    {
+        "id": 4,
+        "name": "Office Essentials Inc",
+        "contact": "purchasing@officeessentials.com",
+        "address": "400 Business Park, Corporate City, NY",
+        "balance": 450.00,
+        "paymentTerms": "Net 15",
+        "status": "Active"
+    },
+    {
+        "id": 5,
+        "name": "Global Distributors",
+        "contact": "orders@globaldist.com",
+        "address": "500 Trade Center, International Port, FL",
+        "balance": 0.00,
+        "paymentTerms": "COD",
+        "status": "Active"
+    }
+]

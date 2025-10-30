@@ -1,0 +1,27 @@
+# TODO List for Microsoft Business Central Clone
+
+- [x] Create index.html with basic HTML structure, sidebar, top bar, main content, and CDN links for Chart.js, DataTables.js, Font Awesome.
+- [x] Create css/style.css with Fluent Design styles, layout, responsive design, colors, typography.
+- [x] Create js/router.js for dynamic module loading and routing.
+- [x] Create js/main.js for app initialization, event listeners, and default module loading.
+- [x] Create js/modules/dashboard.js with KPIs, charts, action tiles.
+- [x] Create js/modules/sales.js with subsections, tables, CRUD operations.
+- [x] Create js/modules/customers.js with customer list, modals, CRUD.
+- [x] Create js/modules/vendors.js similar to customers for vendors.
+- [x] Create js/modules/items.js for inventory items table and management.
+- [x] Create js/modules/inventory.js for warehouse overview and ledger.
+- [x] Create js/modules/purchasing.js for purchase orders and receipts.
+- [x] Create js/modules/finance.js with ledger, journals, financial reports.
+- [x] Create js/modules/projects.js for job cards and task tracking.
+- [x] Create js/modules/reports.js with combined reports and export mocks.
+- [x] Create js/modules/settings.js for company info, roles, theme toggle.
+- [x] Create data/customers.json with dummy customer data.
+- [x] Create data/vendors.json with dummy vendor data.
+- [x] Create data/items.json with dummy item data.
+- [x] Create data/invoices.json with dummy invoice data.
+- [x] Create data/purchase_orders.json with dummy PO data.
+- [x] Create data/projects.json with dummy project data.
+- [x] Create data/finance.json with dummy financial data.
+- [x] Create assets/logo.png (placeholder).
+- [x] Create assets/icons/ directory with placeholder icons.
+- [x] Test the application by opening index.html in browser and verifying functionality.

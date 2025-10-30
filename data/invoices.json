@@ -1,0 +1,62 @@
+[
+    {
+        "id": "INV001",
+        "customer": "Acme Corporation",
+        "date": "2023-01-15",
+        "amount": 2500.00,
+        "status": "Paid",
+        "dueDate": "2023-02-14",
+        "items": [
+            {"description": "Office Desk Chair", "quantity": 5, "price": 299.99, "total": 1499.95},
+            {"description": "Wireless Keyboard", "quantity": 10, "price": 49.99, "total": 499.90}
+        ]
+    },
+    {
+        "id": "INV002",
+        "customer": "Tech Solutions Inc",
+        "date": "2023-01-20",
+        "amount": 1500.00,
+        "status": "Paid",
+        "dueDate": "2023-02-19",
+        "items": [
+            {"description": "LED Monitor 24\"", "quantity": 3, "price": 249.99, "total": 749.97},
+            {"description": "External Hard Drive 1TB", "quantity": 5, "price": 99.99, "total": 499.95}
+        ]
+    },
+    {
+        "id": "INV003",
+        "customer": "Global Enterprises",
+        "date": "2023-02-01",
+        "amount": 3200.00,
+        "status": "Pending",
+        "dueDate": "2023-03-03",
+        "items": [
+            {"description": "Office Desk Chair", "quantity": 8, "price": 299.99, "total": 2399.92},
+            {"description": "Printer Paper A4", "quantity": 20, "price": 12.99, "total": 259.80}
+        ]
+    },
+    {
+        "id": "INV004",
+        "customer": "Retail Chain Ltd",
+        "date": "2023-02-10",
+        "amount": 850.00,
+        "status": "Paid",
+        "dueDate": "2023-02-25",
+        "items": [
+            {"description": "Whiteboard Markers", "quantity": 50, "price": 6.99, "total": 349.50},
+            {"description": "Printer Paper A4", "quantity": 30, "price": 12.99, "total": 389.70}
+        ]
+    },
+    {
+        "id": "INV005",
+        "customer": "Manufacturing Co",
+        "date": "2023-02-15",
+        "amount": 1800.00,
+        "status": "Overdue",
+        "dueDate": "2023-02-28",
+        "items": [
+            {"description": "Network Cable Cat6", "quantity": 25, "price": 19.99, "total": 499.75},
+            {"description": "LED Monitor 24\"", "quantity": 4, "price": 249.99, "total": 999.96}
+        ]
+    }
+]

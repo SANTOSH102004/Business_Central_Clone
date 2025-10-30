@@ -1,0 +1,47 @@
+[
+    {
+        "id": "PO001",
+        "vendor": "Supply Chain Partners",
+        "date": "2023-01-10",
+        "amount": 3750.00,
+        "status": "Received",
+        "expectedDate": "2023-01-25",
+        "notes": "Urgent delivery required"
+    },
+    {
+        "id": "PO002",
+        "vendor": "Industrial Supplies Co",
+        "date": "2023-01-15",
+        "amount": 2400.00,
+        "status": "Open",
+        "expectedDate": "2023-02-01",
+        "notes": "Standard delivery"
+    },
+    {
+        "id": "PO003",
+        "vendor": "Tech Components Ltd",
+        "date": "2023-01-20",
+        "amount": 4800.00,
+        "status": "Released",
+        "expectedDate": "2023-02-05",
+        "notes": "Electronic components for new project"
+    },
+    {
+        "id": "PO004",
+        "vendor": "Office Essentials Inc",
+        "date": "2023-02-01",
+        "amount": 1200.00,
+        "status": "Invoiced",
+        "expectedDate": "2023-02-10",
+        "notes": "Monthly office supplies"
+    },
+    {
+        "id": "PO005",
+        "vendor": "Global Distributors",
+        "date": "2023-02-05",
+        "amount": 3200.00,
+        "status": "Open",
+        "expectedDate": "2023-02-20",
+        "notes": "Bulk order for warehouse"
+    }
+]

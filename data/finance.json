@@ -1,0 +1,123 @@
+{
+    "accounts": [
+        {
+            "number": "1000",
+            "name": "Cash",
+            "type": "Asset",
+            "balance": 50000.00
+        },
+        {
+            "number": "1100",
+            "name": "Accounts Receivable",
+            "type": "Asset",
+            "balance": 15000.00
+        },
+        {
+            "number": "1200",
+            "name": "Inventory",
+            "type": "Asset",
+            "balance": 25000.00
+        },
+        {
+            "number": "2000",
+            "name": "Accounts Payable",
+            "type": "Liability",
+            "balance": 8000.00
+        },
+        {
+            "number": "3000",
+            "name": "Revenue",
+            "type": "Revenue",
+            "balance": 150000.00
+        },
+        {
+            "number": "4000",
+            "name": "Cost of Goods Sold",
+            "type": "Expense",
+            "balance": 75000.00
+        },
+        {
+            "number": "4100",
+            "name": "Operating Expenses",
+            "type": "Expense",
+            "balance": 45000.00
+        },
+        {
+            "number": "5000",
+            "name": "Retained Earnings",
+            "type": "Equity",
+            "balance": 75000.00
+        }
+    ],
+    "transactions": [
+        {
+            "date": "2023-01-15",
+            "description": "Sales Invoice #INV001",
+            "account": "Accounts Receivable",
+            "debit": 2500.00,
+            "credit": 0.00,
+            "balance": 2500.00
+        },
+        {
+            "date": "2023-01-15",
+            "description": "Cash Receipt - Invoice #INV001",
+            "account": "Cash",
+            "debit": 0.00,
+            "credit": 2500.00,
+            "balance": 2500.00
+        },
+        {
+            "date": "2023-01-20",
+            "description": "Purchase Order #PO001",
+            "account": "Inventory",
+            "debit": 3750.00,
+            "credit": 0.00,
+            "balance": 3750.00
+        },
+        {
+            "date": "2023-01-20",
+            "description": "Vendor Payment - PO #PO001",
+            "account": "Accounts Payable",
+            "debit": 0.00,
+            "credit": 3750.00,
+            "balance": 3750.00
+        },
+        {
+            "date": "2023-02-01",
+            "description": "Monthly Rent Expense",
+            "account": "Operating Expenses",
+            "debit": 3000.00,
+            "credit": 0.00,
+            "balance": 3000.00
+        }
+    ],
+    "journals": [
+        {
+            "date": "2023-01-15",
+            "documentNo": "JV001",
+            "description": "Monthly Depreciation",
+            "account": "Accumulated Depreciation",
+            "debit": 1000.00,
+            "credit": 0.00,
+            "status": "Posted"
+        },
+        {
+            "date": "2023-01-16",
+            "documentNo": "JV002",
+            "description": "Office Rent",
+            "account": "Rent Expense",
+            "debit": 2000.00,
+            "credit": 0.00,
+            "status": "Posted"
+        },
+        {
+            "date": "2023-01-20",
+            "documentNo": "JV003",
+            "description": "Equipment Purchase",
+            "account": "Fixed Assets",
+            "debit": 5000.00,
+            "credit": 0.00,
+            "status": "Open"
+        }
+    ]
+}

@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "description": "Office Desk Chair",
+        "quantity": 25,
+        "unitCost": 150.00,
+        "price": 299.99,
+        "reorderPoint": 10,
+        "category": "Furniture",
+        "status": "Active"
+    },
+    {
+        "id": 2,
+        "description": "Wireless Keyboard",
+        "quantity": 45,
+        "unitCost": 25.00,
+        "price": 49.99,
+        "reorderPoint": 20,
+        "category": "Electronics",
+        "status": "Active"
+    },
+    {
+        "id": 3,
+        "description": "LED Monitor 24\"",
+        "quantity": 8,
+        "unitCost": 120.00,
+        "price": 249.99,
+        "reorderPoint": 15,
+        "category": "Electronics",
+        "status": "Active"
+    },
+    {
+        "id": 4,
+        "description": "Printer Paper A4",
+        "quantity": 200,
+        "unitCost": 5.00,
+        "price": 12.99,
+        "reorderPoint": 50,
+        "category": "Office Supplies",
+        "status": "Active"
+    },
+    {
+        "id": 5,
+        "description": "Coffee Machine",
+        "quantity": 3,
+        "unitCost": 80.00,
+        "price": 179.99,
+        "reorderPoint": 5,
+        "category": "Appliances",
+        "status": "Active"
+    },
+    {
+        "id": 6,
+        "description": "Network Cable Cat6",
+        "quantity": 75,
+        "unitCost": 8.00,
+        "price": 19.99,
+        "reorderPoint": 25,
+        "category": "Electronics",
+        "status": "Active"
+    },
+    {
+        "id": 7,
+        "description": "Whiteboard Markers",
+        "quantity": 12,
+        "unitCost": 2.50,
+        "price": 6.99,
+        "reorderPoint": 20,
+        "category": "Office Supplies",
+        "status": "Active"
+    },
+    {
+        "id": 8,
+        "description": "External Hard Drive 1TB",
+        "quantity": 15,
+        "unitCost": 45.00,
+        "price": 99.99,
+        "reorderPoint": 10,
+        "category": "Electronics",
+        "status": "Active"
+    }
+]
